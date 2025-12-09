@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Pixana Ultimate</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    font-family: sans-serif;
+  }
+
+  body {
+    background: url('./src/ui/background.png') no-repeat top left;
+    background-size: 1920px 1080px;
+  }
+
+  .button {
+    position: absolute;
+    border: none;
+    cursor: pointer;
+    background-color: transparent;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 0;
+  }
+
+  #btnParser { width: 410.16px; height: 102.99px; left: 129.44px; top: 45px; background-image: url('./src/ui/btn_parser.png'); }
+  #btnOrders { width: 410.16px; height: 102.99px; left: 129.44px; top: 306px; background-image: url('./src/ui/btn_orders.png'); }
+  #btnAnalytics { width: 410.16px; height: 102.99px; left: 129.44px; top: 568px; background-image: url('./src/ui/btn_analytics.png'); }
+  #btnContacts { width: 410.16px; height: 102.99px; left: 129.44px; top: 822px; background-image: url('./src/ui/btn_contacts.png'); }
+
+  #log {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    width: 400px;
+    height: 400px;
+    background: rgba(255,255,255,0.9);
+    overflow-y: auto;
+    padding: 10px;
+    border: 1px solid #ccc;
+    font-size: 12px;
+  }
+</style>
+</head>
+<body>
+  <button id="btnParser" class="button"></button>
+  <button id="btnOrders" class="button"></button>
+  <button id="btnAnalytics" class="button"></button>
+  <button id="btnContacts" class="button"></button>
+
+  <div id="log"></div>
+
+  <script src="./renderer.js"></script>
+</body>
+</html>
